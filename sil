@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Java Style Website</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #1e1e1e;
+            font-family: "Consolas", "Courier New", monospace;
+            color: #d4d4d4;
+        }
+
+        header {
+            background-color: #252526;
+            padding: 20px;
+            border-bottom: 3px solid #f89820;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #f89820;
+        }
+
+        nav {
+            background-color: #333333;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #9cdcfe;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .card {
+            background-color: #252526;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #f89820;
+            box-shadow: 0 0 10px #000;
+        }
+
+        .keyword { color: #569cd6; }
+        .string { color: #ce9178; }
+        .comment { color: #6a9955; }
+
+        button {
+            background-color: #f89820;
+            border: none;
+            padding: 10px 20px;
+            color: #1e1e1e;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffb347;
+        }
+
+        footer {
+            background-color: #252526;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 2px solid #f89820;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>public class MyWebsite { }</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Über</a>
+    <a href="#">Kontakt</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <p><span class="comment">// Willkommen auf meiner Java-Style Website</span></p>
+        <p>
+            <span class="keyword">String</span> message = 
+            <span class="string">"Hallo Welt!"</span>;
+        </p>
+        <button onclick="showMessage()">Run</button>
+    </div>
+
+    <div class="card">
+        <p><span class="keyword">public static void</span> about() {</p>
+        <p>&nbsp;&nbsp;System.out.println(<span class="string">"Diese Seite sieht aus wie Code."</span>);</p>
+        <p>}</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Java Style Website
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Hallo Welt! Java Style aktiviert ☕");
+    }
+</script>
+
+</body>
+</html>
